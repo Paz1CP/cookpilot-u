@@ -21,7 +21,6 @@ Organizar la alimentación del hogar implica decidir qué cocinar, calcular porc
 
 **CookPilot conecta todo el recorrido alimentario en una misma aplicación Android.** El catálogo proporciona los datos de las recetas; CookPlan los organiza por fecha y porciones; CookList transforma la planificación en necesidades de compra; CookMode acompaña al usuario durante la preparación.
 
-Esta edición corresponde al proyecto universitario de **Desarrollo de Aplicaciones Móviles · 2026-II**, independiente de la implementación comercial de CookPilot.
 
 | Plataforma | Arquitectura | Operaciones REST | Temporizadores |
 | :---: | :---: | :---: | :---: |
@@ -370,7 +369,7 @@ La publicación de este repositorio permite examinar la implementación con fine
 
 <div align="center">
   <img src="app/src/main/assets/images/cookpilot_logo.png" alt="" width="40" />
-  <p><strong>CookPilot · Edición universitaria</strong></p>
+  <p><strong>CookPilot</strong></p>
   <p>Planificar · Comprar · Cocinar</p>
   <p>Desarrollo de Aplicaciones Móviles · 2026-II</p>
 </div>
